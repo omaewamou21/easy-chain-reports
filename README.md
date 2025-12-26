@@ -32,7 +32,7 @@ as a Junior Software Developer.
 - ASP.NET MVC
 - Minimal APIs
 - SQL Server
-- Dapper / EF Core (choose one)
+- Dapper
 - JavaScript / jQuery
 - Git & GitHub
 
